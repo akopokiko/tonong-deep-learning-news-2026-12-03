@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "site_id": "tonong-deep-learning-news-v1",
+  "artifact_marker": "tonong-deep-learning-news-v1",
+  "topic": "Deep Learning",
+  "as_of": "2026-12-03T22:09:24.822Z",
+  "window_start": "2026-11-26T22:09:24.822Z",
+  "window_days": 7,
+  "story_count": 20,
+  "source_policy": "Each story includes an HTTPS source URL and publication timestamp within the bounded window."
+}
